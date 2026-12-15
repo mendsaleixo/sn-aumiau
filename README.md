@@ -2,7 +2,7 @@
 
 Desafio do bootcamp Virada ServiceNow 2, da 4MATT (agosto de 2026).
 
-![Portal /aumiau](docs/screenshots/lab06_05.png)
+![Portal /aumiau](docs/prints/lab06_05.png)
 
 ## O desafio
 
@@ -27,5 +27,6 @@ Uma rede de pet shops com 8 lojas e e-commerce controlava mais de 3.000 produtos
 | [LAB 03](docs/LAB03.md) | Catálogo e fluxo para pedidos críticos |
 | [LAB 04](docs/LAB04.md) | Service Portal e ouvidoria |
 | [LAB 05](docs/LAB05.md) | Dados de exemplo e painel de gestão |
+| [LAB 06](docs/LAB06.md) | Desafios extras |
 
-Prints: [fluxo no Flow Designer](docs/screenshots/flow-designer.png) · [painel de gestão](docs/screenshots/dashboard.png)
+Prints: [fluxo no Flow Designer](docs/prints/flow-designer.png) · [painel de gestão](docs/prints/dashboard.png)
