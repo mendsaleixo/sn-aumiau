@@ -2,7 +2,7 @@
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3d75060893919b1062d0b4697bba10ab" label="Produto" max_length="40" name="x_49127_aumiau_p_0_produto" type="collection">
         <element attributes="edge_encryption_enabled=true" label="Marca" max_length="40" name="marca" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Unidade" max_length="40" name="unidade" type="string"/>
-        <element attributes="edge_encryption_enabled=true" label="Nome" max_length="150" name="nome" type="string"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Nome" max_length="150" name="nome" type="string"/>
         <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Descricao" max_length="150" name="descricao" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="SKU" max_length="40" name="sku" type="string"/>
