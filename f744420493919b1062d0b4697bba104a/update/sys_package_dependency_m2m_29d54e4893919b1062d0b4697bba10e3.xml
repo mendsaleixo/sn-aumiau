@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">beec6fc5f073031001ffe61a9d6c4898</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 22:26:40</sys_created_on>
+        <sys_id>29d54e4893919b1062d0b4697bba10e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 22:26:40</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

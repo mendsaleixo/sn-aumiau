@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 22:26:43</sys_created_on>
+        <sys_id>02d5ce4893919b1062d0b4697bba1028</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_49127_aumiau_p_0_ouvidoria.x_49127_aumiau_p_0.aumiau_admin</sys_name>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_security_acl display_value="x_49127_aumiau_p_0_ouvidoria">86d54e4893919b1062d0b4697bba10b5</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_02d5ce4893919b1062d0b4697bba1028</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 22:26:43</sys_updated_on>
+        <sys_user_role display_value="x_49127_aumiau_p_0.aumiau_admin" name="x_49127_aumiau_p_0.aumiau_admin">b344420493919b1062d0b4697bba1096</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

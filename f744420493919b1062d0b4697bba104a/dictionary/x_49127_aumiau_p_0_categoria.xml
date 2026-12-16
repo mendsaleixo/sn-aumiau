@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="13b44a4493919b1062d0b4697bba1053" label="Categoria" max_length="40" name="x_49127_aumiau_p_0_categoria" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element default="true" label="Ativo" max_length="40" name="ativo" type="boolean"/>
+        <element display="true" label="Categoria" mandatory="true" max_length="40" name="categoria" type="string"/>
+    </element>
+</database>

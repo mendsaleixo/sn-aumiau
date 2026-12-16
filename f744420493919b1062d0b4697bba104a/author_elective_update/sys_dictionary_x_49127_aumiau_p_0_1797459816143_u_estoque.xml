@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="u_estoque" table="x_49127_aumiau_p_0_1797459816143">
+        <active>true</active>
+        <array>false</array>
+        <attributes>import_attribute_name=Estoque</attributes>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>Estoque</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>u_estoque</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="Integer">integer</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_49127_aumiau_p_0_1797459816143</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 22:23:38</sys_created_on>
+        <sys_id>7c2542c493919b1062d0b4697bba10b4</sys_id>
+        <sys_name>Estoque</sys_name>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_update_name>sys_dictionary_x_49127_aumiau_p_0_1797459816143_u_estoque</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 22:23:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</application>
+        <file_path/>
+        <instance_id>72c7c76bfbd94398363cf633beefdc69</instance_id>
+        <instance_name>dev403536</instance_name>
+        <name>sys_dictionary_x_49127_aumiau_p_0_1797459816143_u_estoque</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_estoque" table="x_49127_aumiau_p_0_1797459816143"><active>true</active><array>false</array><attributes>import_attribute_name=Estoque</attributes><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>Estoque</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_estoque</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Integer">integer</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_49127_aumiau_p_0_1797459816143</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 22:23:38</sys_created_on><sys_id>7c2542c493919b1062d0b4697bba10b4</sys_id><sys_name>Estoque</sys_name><sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package><sys_policy/><sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope><sys_update_name>sys_dictionary_x_49127_aumiau_p_0_1797459816143_u_estoque</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 22:23:38</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1311503586</payload_hash>
+        <record_name>Aumiau P 0 1797459816143.Estoque</record_name>
+        <reverted_from/>
+        <source>3744420493919b1062d0b4697bba104e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 22:23:38</sys_created_on>
+        <sys_id>892542c493919b1062d0b4697bba10e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a280f437e40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 22:23:38</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>c92542c421919b102f4be2ad3cb81de7</update_guid>
+        <update_guid_history>c92542c421919b102f4be2ad3cb81de7:-1311503586</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 22:25:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>076de5c107ad459a8039c89db4782be4</sys_id>
+        <sys_metadata>7c2542c493919b1062d0b4697bba10b4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Estoque</sys_name>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_parent display_value="">b82542c493919b1062d0b4697bba109e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_scope_delete display_value="">31a98988859545c0b6e8e2ff0d327640</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_49127_aumiau_p_0_1797459816143_u_estoque</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_49127_aumiau_p_0_1797459816143_u_estoque">892542c493919b1062d0b4697bba10e8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 22:25:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
