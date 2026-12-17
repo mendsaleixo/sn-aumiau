@@ -81,7 +81,9 @@
 * Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
 * Avoid `current.setAbortAction()` and generate a separate record
 * Use `producer.var1` to access variables
-*/]]></script>
+*/
+
+gs.addInfoMessage('Seu pedido foi enviado com sucesso para o time de Vendas!');]]></script>
         <secondary_owners/>
         <short_description>Peça um produto da loja; o pedido é registrado direto, sem carrinho.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
@@ -91,14 +93,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-16 22:55:21</sys_created_on>
         <sys_id>e56ccacc93d19b1062d0b4697bba1097</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name>Solicitar produto</sys_name>
         <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
         <sys_policy/>
         <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
         <sys_update_name>sc_cat_item_producer_e56ccacc93d19b1062d0b4697bba1097</sys_update_name>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-16 22:57:01</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 22:15:17</sys_updated_on>
         <table_name>x_49127_aumiau_p_0_pedido</table_name>
         <taxonomy_topic/>
         <template/>
@@ -106,7 +108,7 @@
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>7</version>
+        <version>8</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
