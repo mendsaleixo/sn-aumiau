@@ -1,35 +1,76 @@
-# LAB 04 — Portal & Ouvidoria
+# LAB 04: Service Portal
 
 ## O que era esperado
 
-Criar e personalizar a vitrine digital voltada para o cliente final da AuMiau no **Service Portal** (`/aumiau`), enxugando menus de navegação, aplicando a identidade visual da marca por meio do _Branding Editor_ e estruturando a página inicial com widgets customizados.
+Dar à AuMiau uma vitrine própria no Service Portal:
+
+- um portal novo em `/aumiau`, ligado à aplicação, com o logo e o ícone da loja;
+- o menu do topo reduzido ao que o cliente usa: Base de Conhecimento e Requisições, além do perfil e do Tour;
+- as cores da marca pelo Branding Editor: marrom `#4A362A`, turquesa `#159AA6` e laranja `#F5A623`, sobre fundo creme;
+- uma homepage com o banner da loja no topo (estilo Cover) e o buscador com o texto da marca: "Como posso AUjudar?".
 
 ---
 
 ## Como foi feito
 
-1. **Missão 01 — Novo Portal (a vitrine da AuMiau):**
-   - Criação do portal pelo _Service Portal Configuration_ (`sp_config`), o hub central de portais, páginas, widgets e temas.
-   - Preenchimento do registro: `Title` = AuMiau Pet Shop, `URL suffix` = aumiau, `Homepage` = Index, `Application` = AuMiau Pet Shop, `Main menu` = SP Header Menu.
-   - Upload do logotipo (`logo-aumiau.png`, com Logo Alt Text "AuMiau Pet Shop") e do ícone (`icon-aumiau.png`) direto no registro do portal, via _Upload an image_.
-   - Validação navegando em `/aumiau`, já com logotipo e ícone da loja aplicados.
-     ![Novo Portal — a vitrine da AuMiau](prints/lab04_01.png)
+1. **Portal** criado no Service Portal Configuration: título AuMiau Pet Shop, sufixo `aumiau`, homepage Index, aplicação AuMiau Pet Shop, menu SP Header Menu e tema Coral, o mesmo do portal padrão. Logo `logo-aumiau.png` (com o texto alternativo AuMiau Pet Shop) e ícone `icon-aumiau.png` anexados no próprio registro.
+2. **Menu do topo**: uma cópia do SP Header Menu dentro da aplicação, "AuMiau Header Menu", com dois itens, Base de Conhecimento (base de conhecimento, página `kb_view2`) e Requisições (página `my_requests`), cada um com a mesma condição de acesso do item original. O perfil e o Tour vêm do próprio widget do cabeçalho.
+3. **Cores** no Branding Editor:
 
-2. **Missão 02 — Menu (só o essencial):**
-   - Edição do `SP Header Menu` do portal, removendo os itens excedentes e mantendo apenas Base de Conhecimento e Requisições (além do ícone de perfil e do tour).
-   - Renomeação dos labels para português: _Base de Conhecimento_ e _Requisições_.
-     ![Menu — só o essencial](prints/lab04_02.png)
+   | Uso | Cor |
+   |---|---|
+   | Primária, links e passar o mouse nos links do topo | turquesa `#159AA6` |
+   | Destaque (Warning) | laranja `#F5A623` |
+   | Texto e links do topo | marrom `#4A362A` |
+   | Fundo da página | creme `#FBF6EE` |
 
-3. **Missão 03 — Branding (a marca da AuMiau):**
-   - Confirmação do logotipo (`logo-aumiau.png`) no _Branding Editor_, já anexado na Missão 01.
-   - Ajuste da paleta de cores para a identidade da marca: marrom `#4A362A`, turquesa `#159AA6` e laranja `#F5A623`, sobre fundo creme.
-   - Definição do ícone do portal e salvamento das alterações após revisão da pré-visualização.
-     ![Branding — a marca da AuMiau](prints/lab04_03.png)
+4. **Homepage**: uma cópia da página Index dentro da aplicação, "AuMiau Home" (`aumiau_index`), feita com o *Clone Page*, e definida como homepage do portal. No primeiro container, o banner `banner-aumiau.png` como imagem de fundo, com estilo Cover. No buscador, pelas *Instance Options* (Ctrl + clique direito no título):
+   - Title: Como posso AUjudar?
+   - Short description: pesquise sua necessidade em nossa loja
+   - Typeahead Search: `{title: 'Diga o que precisa aqui...', size: 'lg', color: 'default'}` (só o título mudou; tamanho e cor ficaram como estavam)
 
-4. **Missão 04 — Widgets (organizando a homepage):**
-   - Montagem da Homepage no _Service Portal Designer_, com banner (`banner-aumiau.png`) definido como Background image do container do topo, com Background style `Cover`.
-   - Edição do widget de busca via _Instance Options_ (Ctrl + botão direito no título do widget), configurando `Title` = "Como posso AUjudar?", `Short description` = "pesquise sua necessidade em nossa loja" e `Typeahead Search` = "Diga o que precisa aqui...".
-   - Organização de containers e linhas para a home final (banner no topo, busca em destaque, atalhos abaixo) e salvamento.
-     ![Widgets — organizando a homepage](prints/lab04_04.png)
+### Diferenças em relação ao enunciado
+
+- **Cópias do menu e da página inicial.** O enunciado edita o SP Header Menu e a página Index. Os dois são registros padrão da plataforma, compartilhados com o portal `/sp`. Editar os originais mudaria também o `/sp` e deixaria essas mudanças fora da aplicação, e portanto fora do repositório. Por isso o menu e a página foram copiados para dentro da AuMiau, e as cópias foram ajustadas e ligadas ao portal. O `/sp` continuou como era.
+- **Tom do creme.** O enunciado fala em fundo creme, mas não dá o código; foi usado `#FBF6EE`.
+- **Altura do banner.** Com a altura padrão do container, o banner aparece cortado no topo. O enunciado não pede ajuste aqui; a correção da altura é uma das atividades extras (LAB06).
 
 ---
+
+## Testes
+
+| Verificação | Resultado |
+|---|---|
+| `/aumiau` abre | Abre, com o logo no topo e o ícone na aba |
+| Menu do topo | Só Base de Conhecimento, Requisições, Tours e o perfil |
+| Cores | Fundo creme, ícones e links turquesa, texto marrom |
+| Homepage | Banner da loja, "Como posso AUjudar?", a descrição e "Diga o que precisa aqui..." no buscador |
+| Portal padrão `/sp` | Sem mudança |
+
+---
+
+## Prática
+
+### 1. Portal novo
+
+![Registro do portal](prints/lab04-portal-registro.jpg)
+
+![Portal /aumiau com o logo da loja](prints/lab04-portal-aumiau.jpg)
+
+### 2. Menu do topo
+
+![Cópia do menu, com dois itens](prints/lab04-menu-registro.jpg)
+
+![Menu reduzido no portal](prints/lab04-menu-portal.jpg)
+
+### 3. Branding
+
+![Logo no Branding Editor](prints/lab04-branding-logo.jpg)
+
+![Cores da marca](prints/lab04-branding-cores.jpg)
+
+### 4. Homepage
+
+![Instance Options do buscador](prints/lab04-buscador-opcoes.jpg)
+
+![Homepage com banner e buscador](prints/lab04-home-final.jpg)
