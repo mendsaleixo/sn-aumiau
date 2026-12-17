@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">0a1bf45c93d51f1062d0b4697bba1014</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"auto","scoreAlignment":"start","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Pedido","sourceType":"table","tableOrViewName":"x_49127_aumiau_p_0_pedido","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzQ5MTI3X2F1bWlhdV9wXzBfcGVkaWRvMTc5NzUwNzYyOTcxMg==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Todos os pedidos","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzQ5MTI3X2F1bWlhdV9wXzBfcGVkaWRvMTc5NzUwNzYyOTcxMg==","id":"ZEdGaWJHVjRYelE1TVRJM1gyRjFiV2xoZFY5d1h6QmZjR1ZrYVdSdk1UYzVOelV3TnpZeU9UY3hNZz09MTc5NzUwNzYzMzAyMg==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"fkh2a9z2","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props>
+        <h>12</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Pedido","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"Todos os pedidos","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 11:40:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c8abb4dc93d51f1062d0b4697bba10aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_c8abb4dc93d51f1062d0b4697bba10aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 11:40:56</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Todos os pedidos"}</widget_props>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</application>
+        <file_path/>
+        <instance_id>72c7c76bfbd94398363cf633beefdc69</instance_id>
+        <instance_name>dev403536</instance_name>
+        <name>par_dashboard_widget_c8abb4dc93d51f1062d0b4697bba10aa</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">0a1bf45c93d51f1062d0b4697bba1014</canvas><component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component><component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","scoreSize":"auto","scoreAlignment":"start","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Pedido","sourceType":"table","tableOrViewName":"x_49127_aumiau_p_0_pedido","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzQ5MTI3X2F1bWlhdV9wXzBfcGVkaWRvMTc5NzUwNzYyOTcxMg==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Todos os pedidos","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzQ5MTI3X2F1bWlhdV9wXzBfcGVkaWRvMTc5NzUwNzYyOTcxMg==","id":"ZEdGaWJHVjRYelE1TVRJM1gyRjFiV2xoZFY5d1h6QmZjR1ZrYVdSdk1UYzVOelV3TnpZeU9UY3hNZz09MTc5NzUwNzYzMzAyMg==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":null,"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"fkh2a9z2","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"Pedido","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"Todos os pedidos","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.c8abb4dc93d51f1062d0b4697bba10aa"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 11:40:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c8abb4dc93d51f1062d0b4697bba10aa</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package><sys_policy/><sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope><sys_update_name>par_dashboard_widget_c8abb4dc93d51f1062d0b4697bba10aa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 11:40:56</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Todos os pedidos"}</widget_props><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-2018828528</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>4d3742cc93919b1062d0b4697bba100b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 11:40:56</sys_created_on>
+        <sys_id>44abb4dc93d51f1062d0b4697bba10af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a283ce2aa80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 11:40:56</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>c0abb4dcafd51f10e88b70265e9299ae</update_guid>
+        <update_guid_history>c0abb4dcafd51f10e88b70265e9299ae:-2018828528</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">c7fb781093191f1062d0b4697bba10fc</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 11:42:30</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>558a9572f42844c0b9199a67ee59ee84</sys_id>
+        <sys_metadata>c8abb4dc93d51f1062d0b4697bba10aa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_scope_delete display_value="">31a98988859545c0b6e8e2ff0d327640</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_c8abb4dc93d51f1062d0b4697bba10aa</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_c8abb4dc93d51f1062d0b4697bba10aa">44abb4dc93d51f1062d0b4697bba10af</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 11:42:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">0a1bf45c93d51f1062d0b4697bba1014</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"parFilter":"","allowAdditionalGroupByPerMetric":false,"groupBy":[],"sortBy":null,"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"figh95eb","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","columns":"number,priority,state,assigned_to,short_description,sys_class_name","table":"x_49127_aumiau_p_0_ouvidoria","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Ouvidoria — últimas manifestações","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Ouvidoria","sourceType":"table","tableOrViewName":"x_49127_aumiau_p_0_ouvidoria","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzQ5MTI3X2F1bWlhdV9wXzBfb3V2aWRvcmlhMTc5NzUwODAwNTU5OQ==","dataCategories":["trend","group","simple"]}],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false}</component_props>
+        <h>21</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.625d345493191f1062d0b4697bba10df"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.625d345493191f1062d0b4697bba10df"},{"comment":"","message":"Ouvidoria — últimas manifestações","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.625d345493191f1062d0b4697bba10df"},{"comment":"","message":"Ouvidoria","code":"PAR_DASHBOARD.0a1bf45c93d51f1062d0b4697bba1014.625d345493191f1062d0b4697bba10df"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 11:48:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>625d345493191f1062d0b4697bba10df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_625d345493191f1062d0b4697bba10df</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 11:48:28</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Ouvidoria — últimas manifestações"}</widget_props>
+        <x>0</x>
+        <y>12</y>
+    </par_dashboard_widget>
+</record_update>
