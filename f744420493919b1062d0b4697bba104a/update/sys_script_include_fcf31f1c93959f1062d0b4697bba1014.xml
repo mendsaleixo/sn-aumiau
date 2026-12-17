@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_49127_aumiau_p_0.AuMiauCEP</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>Consulta o CEP no ViaCEP para preencher o endereço do Solicitar produto.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>AuMiauCEP</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AuMiauCEP = Class.create();
+AuMiauCEP.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    // Recebe o CEP (sysparm_cep) e devolve o endereço em JSON
+    buscarCep: function() {
+        var cep = String(this.getParameter('sysparm_cep') || '').replace(/\D/g, '');
+        if (cep.length != 8)
+            return JSON.stringify({ erro: true });
+
+        try {
+            var rm = new sn_ws.RESTMessageV2('x_49127_aumiau_p_0.ViaCEP', 'Consultar CEP');
+            rm.setStringParameterNoEscape('cep', cep);
+            var resp = rm.execute();
+            if (resp.getStatusCode() != 200)
+                return JSON.stringify({ erro: true });
+
+            var dados = JSON.parse(resp.getBody());
+            if (dados.erro)
+                return JSON.stringify({ erro: true });
+
+            return JSON.stringify({
+                erro: false,
+                endereco: dados.logradouro,
+                bairro: dados.bairro,
+                cidade: dados.localidade,
+                estado: dados.uf
+            });
+        } catch (e) {
+            gs.error('AuMiauCEP: falha ao consultar o CEP ' + cep + ': ' + e.message);
+            return JSON.stringify({ erro: true });
+        }
+    },
+
+    type: 'AuMiauCEP'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 22:46:26</sys_created_on>
+        <sys_id>fcf31f1c93959f1062d0b4697bba1014</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AuMiauCEP</sys_name>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_update_name>sys_script_include_fcf31f1c93959f1062d0b4697bba1014</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 22:46:26</sys_updated_on>
+    </sys_script_include>
+</record_update>
