@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="91d54e4893919b1062d0b4697bba10c5" extends="task" label="Ouvidoria" max_length="40" name="x_49127_aumiau_p_0_ouvidoria" type="collection">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="91d54e4893919b1062d0b4697bba10c5" extends="task" label="Ouvidoria" max_length="40" name="x_49127_aumiau_p_0_ouvidoria" text_index="true" type="collection">
         <element label="Tipo de problema" mandatory="true" max_length="255" name="tipo_de_problema" type="string"/>
         <element label="Follow-up" max_length="40" name="followup" type="boolean"/>
     </element>

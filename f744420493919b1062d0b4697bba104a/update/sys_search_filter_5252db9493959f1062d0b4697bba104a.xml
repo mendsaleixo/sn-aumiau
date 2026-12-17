@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Pedido">4e52db9493959f1062d0b4697bba101f</ais_search_source>
+        <label>Pedido</label>
+        <name>Pedido</name>
+        <order>100</order>
+        <search_context_config display_value="AuMiau Atendimento AI Search Configuration">2052d794af959f1065e2e0c24a22c24f</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 22:39:26</sys_created_on>
+        <sys_id>5252db9493959f1062d0b4697bba104a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Pedido</sys_name>
+        <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+        <sys_update_name>sys_search_filter_5252db9493959f1062d0b4697bba104a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 22:39:26</sys_updated_on>
+    </sys_search_filter>
+</record_update>

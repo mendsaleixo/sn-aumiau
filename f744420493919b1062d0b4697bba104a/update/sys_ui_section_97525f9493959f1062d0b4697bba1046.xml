@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="97525f9493959f1062d0b4697bba1046" sys_domain="global" table="x_49127_aumiau_p_0_pedido" version="3" view="workspace-aumiau-atendimento-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>d3525f9493959f1062d0b4697bba104c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>57525f9493959f1062d0b4697bba1089</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cmdb_ci</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>5f525f9493959f1062d0b4697bba1085</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>57525f9493959f1062d0b4697bba104b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>db525f9493959f1062d0b4697bba104f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>d7525f9493959f1062d0b4697bba1088</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>df525f9493959f1062d0b4697bba1084</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>parent</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>5f525f9493959f1062d0b4697bba104e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>53525f9493959f1062d0b4697bba104d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>5b525f9493959f1062d0b4697bba1087</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>53525f9493959f1062d0b4697bba1084</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>57525f9493959f1062d0b4697bba1082</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>produto</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>df525f9493959f1062d0b4697bba104d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>data_de_entrega</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>5f525f9493959f1062d0b4697bba1049</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>nome_do_cliente</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>d3525f9493959f1062d0b4697bba1083</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>desconto</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_id>db525f9493959f1062d0b4697bba1086</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_49127_aumiau_p_0_pedido" sys_domain="global" view="2852d79440959f102f32afd6c704874d">97525f9493959f1062d0b4697bba1046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_49127_aumiau_p_0_pedido</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 22:39:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>97525f9493959f1062d0b4697bba1046</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_49127_aumiau_p_0_pedido</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AuMiau Pet Shop" source="x_49127_aumiau_p_0">f744420493919b1062d0b4697bba104a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AuMiau Pet Shop">f744420493919b1062d0b4697bba104a</sys_scope>
+            <sys_update_name>sys_ui_section_97525f9493959f1062d0b4697bba1046</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 22:39:31</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace AuMiau Atendimento 0" name="workspace-aumiau-atendimento-0">2852d79440959f102f32afd6c704874d</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
