@@ -8,7 +8,7 @@
         <element attributes="edge_encryption_enabled=true" label="SKU" max_length="40" name="sku" type="string"/>
         <element label="Estoque" max_length="40" name="estoque" type="integer"/>
         <element attributes="encode_utf8=false" label="Categoria" max_length="32" name="categoria" reference="x_49127_aumiau_p_0_categoria" type="reference"/>
-        <element label="Preco" max_length="38" name="preco" type="decimal"/>
+        <element label="Preço" max_length="38" name="preco" type="decimal"/>
         <index name="index">
             <element name="categoria"/>
         </index>
